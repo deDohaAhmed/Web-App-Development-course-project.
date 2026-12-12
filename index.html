@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+   
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doha Ahmed's CV</title>
+    <link rel="stylesheet" href="main.css"/>
+    
+</head>
+
+<body> 
+    <!--top bar-->
+    <header>
+      <div class="logo-box">
+       <img src="purplestar.png" alt="" class="header-icon" />
+       <h2>Doha Ahmed</h2>
+      </div>
+       <nav>
+        <button type="button" class = "smallbtn" onclick="goToSection('bio')">Bio</button>
+        <button type="button" class = "smallbtn" onclick="goToSection('files')" >Content</button>
+        <button type="button" class = "smallbtn" onclick="goToSection('contact')">Contact</button>
+        <button type="button" class="smallbtn" onclick="goToHome()">Home</button>
+        <!--switching lang button-->
+        <button id="langbtn" class = "oddbtn">Translate</button>
+       </nav>  
+    </header>
+
+
+<!--1-->
+<section id="hello">
+    <img src="prp.png" alt="Profile picture" class="prp"/>
+    <h1>Welcome to my portfolio!!</h1>
+    <button type="button" class="mainbtn" onclick="showPF()"><strong>Know me Better!</strong></button>
+</section>
+
+<!--2-->
+<div id="PFcontent" style="display: none;"> <!--hide content at first-->
+<section id="bio">
+    <h2>Hey there!</h2>
+    <p>I'm Doha, a Computer Science student at Shaqra University with a lifelong passion for art and design. My goal is to bridge creativity and technology merging visual design with software development to build impactful projects.</p>
+    <p>Age: 19</p>
+    <p>Birth Date: 31/12/2006</p>
+    <p>Major: CS</p>
+  </section>
+
+<!--scrolling down-->
+<div id="files" class="files">
+    <p>Tap on each star to get more info</p>
+</div>
+
+<!--edit thiks later i can add more and edit content also-->
+<!--the folders btns-->
+<div class="folders">
+     <button type="button" class="star-item" onclick="openFolder('skills',this)">
+      <img src="purplestar.png" alt="Skills" class="star-img" />
+      <span class="star-title">Skills</span>
+    </button>
+
+    <!-- Star 2: Certifications -->
+    <button type="button" class="star-item" onclick="openFolder('certifications', this)">
+      <img src="bluestar.png" alt="Certifications" class="star-img" />
+      <span class="star-title">Certifications</span>
+    </button>
+
+    <!-- Star 3: Volunteering -->
+    <button type="button" class="star-item" onclick="openFolder('volunteering', this)">
+      <img src="greenstar.png" alt="Volunteering" class="star-img" />
+      <span class="star-title">Volunteering</span>
+    </button>
+</div>
+
+<!--folders content-->
+<div id="folder-content">
+  <div id="skills" class="folder-box" style="display: none;">
+      <h3>Skills</h3>
+       <p>I enjoy combining programming with visual design—building web pages with HTML, CSS, and JavaScript, working with Python, Java, and MySQL, and creating clean UI/UX layouts,and digital artwork.</p>
+  </div>
+
+  <div id="certifications" class="folder-box" style="display: none;">
+      <h3>Certifications</h3>
+        <p>I continuously build on my computer science and tech foundations through courses, workshops, and hands-on projects across software development, data and AI concepts, and UI/UX design.</p>
+  </div>
+
+  <div id="volunteering" class="folder-box" style="display: none;">
+        <h3>Volunteering</h3>
+        <p>I love taking part in campus initiatives and community activities, from tech clubs and awareness campaigns to creative events and collaborative student projects.</p>
+  </div>
+</div>
+</div>
+
+<!--contact section-->
+  <section id="contact">
+    <h2>For Contact</h2>
+    <p> <img src="at.jpg" alt="Email" class="contact-icon" /><a href="mailto:Dodahoo85@gmail.com">   Email me! </a></p>
+    <p> <img src="gethub.jpg" alt="github" class="contact-icon" /><a href="https://github.com/deDohaAhmed" target="_blank">   My GitHub</a></p>
+    <p> <img src="tel.jpg" alt="phone number" class="contact-icon" /><a href="tel:+966539515586">   Text me!</a></p>
+  </section>
+
+
+  <footer>
+    <p>Doha Ahmed's cv - Web Application Development Course</p>
+  </footer>
+  <script src="main.js"></script>
+  </body>
+</html>
+
+
